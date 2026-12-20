@@ -74,15 +74,17 @@ CCPA/CPRA and other state privacy and consumer-health-data laws).</li>
 <li><strong>Responsible party / data controller:</strong> <strong>Gregory Pryce</strong>, a sole proprietor trading as <strong>Kudu Training</strong>, in the Republic of South Africa, address 125 Fifth Street, Parkmore, Sandton, Johannesburg, 2196, South Africa.</li>
 <li><strong>Information Officer (POPIA):</strong> Gregory Pryce, Founder — <a href="mailto:privacy@kudutraining.com">privacy@kudutraining.com</a></li>
 <li><strong>Privacy contact / to exercise your rights:</strong> <a href="mailto:privacy@kudutraining.com">privacy@kudutraining.com</a></li>
-<li><strong>Effective date:</strong> 16 December 2026  ·  <strong>Version:</strong> 1.3</li>
+<li><strong>Effective date:</strong> 20 December 2026  ·  <strong>Version:</strong> 1.4</li>
 </ul>
 <hr>
 <h1>PART A — GENERAL (all users; South African / POPIA baseline)</h1>
 <h2>1. Summary (the short version)</h2>
 <ul>
 <li>We collect the information you give us (your account details, fitness profile, workouts, body
-metrics, injury/pain flags, photos, and messages to the AI Coach) and a small amount of technical
-data needed to run the app.</li>
+metrics, food diary, injury/pain flags, photos, and messages to the AI Coach) and a small amount of
+technical data needed to run the app.</li>
+<li>If you choose to connect Apple Health or Health Connect, we also read health data from your phone,
+<strong>including past data recorded before you joined Kudu</strong> (Section 3 d2).</li>
 <li>Much of this is <strong>health-related information</strong>, which POPIA treats as <strong>&quot;special personal
 information&quot;</strong> and the GDPR treats as a <strong>special category</strong>. We process it <strong>only with your
 consent</strong> and to provide the Service to you.</li>
@@ -90,7 +92,8 @@ consent</strong> and to provide the Service to you.</li>
 secure, and comply with the law. <strong>We do not sell your personal information.</strong></li>
 <li>To provide the AI Coach, relevant parts of your messages and training context are sent to our AI
 provider (Anthropic) to generate a response. If you connect a wearable, that can include your sleep,
-heart-rate and workout summaries.</li>
+heart-rate and workout summaries. If you photograph a meal or food label, that photo is sent to
+Anthropic too, and we do not keep it.</li>
 <li>You have strong rights over your information, including access, correction, deletion, and
 withdrawing consent. Contact <a href="mailto:privacy@kudutraining.com">privacy@kudutraining.com</a>.</li>
 </ul>
@@ -103,26 +106,51 @@ instructions we will say so.</p>
 <p><strong>a) Account and identity data</strong> — email address; display name and/or username; profile photo/avatar
 if provided; authentication data managed by our backend provider (e.g. a hashed password / session
 tokens). We never see your password in plain text.</p>
-<p><strong>b) Fitness profile and onboarding data</strong> — gender <strong>(health)</strong>, height, body weight <strong>(health)</strong>,
-unit preference; experience/training level, training goal, training days per week and weekdays,
-session-duration preference, available/excluded equipment, and whether you opt into 1RM testing.</p>
+<p><strong>b) Fitness profile and onboarding data</strong> — gender <strong>(health)</strong>, year of birth, height, body weight
+<strong>(health)</strong>, unit preference; experience/training level, training goal, an event you are training for
+and its date, training days per week and weekdays, session-duration preference, available/excluded
+equipment, and whether you opt into 1RM testing.</p>
 <p><strong>c) Workout and performance data</strong> <em>(much of this is health-related)</em> — workout sessions you log
 (date/time, duration, exercises, sets, reps, weights, distance, time, RPE, estimated calories, notes);
 personal bests, estimated and tested 1-rep-max values, progression history, weekly compliance, streaks,
 and the plans you start, adapt, or complete; free-text notes on exercises or workouts.</p>
 <p><strong>d) Body-metric and health-signal data — special personal information (health)</strong> — body-weight
-check-ins over time and related notes; <strong>exercise feedback and pain/injury flags</strong> (e.g. whether an
+check-ins over time and related notes; body fat, lean mass and blood pressure if you enter them;
+<strong>exercise feedback and pain/injury flags</strong> (e.g. whether an
 exercise causes you pain, and injury indicators such as back-pain or knee-pain flags used to tailor
 plans). This is sensitive health data and we treat it accordingly.</p>
 <p><strong>d2) Wearable and health-app data — special personal information (health)</strong> — only if you choose to
-connect a wearable on the Wearables screen: sleep duration and stages, resting heart rate, heart-rate
-variability, breathing rate, VO2 max, steps, active energy, and workouts recorded by your device (type,
-time, distance, heart rate, energy), read from Apple Health or Health Connect on your phone, plus the
-name of the device or app that recorded them. We store daily values and workout summaries, not the
-continuous heart-rate trace. We never write to Apple Health or Health Connect from this feature, and we
-never use this data for advertising, sell it, or share it with data brokers. Connecting is a separate,
-optional consent. <strong>Disconnect and delete data</strong> on the same screen withdraws it, stops the reading and
-deletes what was stored.</p>
+connect Apple Health or Health Connect in the app. Connecting is a separate, optional consent.</p>
+<ul>
+<li><strong>What we read:</strong> sleep duration, times and stages; heart rate, resting heart rate and heart-rate
+variability; breathing rate; blood oxygen; wrist or skin temperature; VO2 max; steps; active energy;
+workouts recorded by your device (type, time, distance, heart rate, energy); weight, body fat, lean
+mass and blood pressure; and the name of the device or app that recorded them. You choose which of
+these your phone lets Kudu read.</li>
+<li><strong>Past data:</strong> we also read data recorded <strong>before you connected</strong>. From Apple Health that is up to
+<strong>10 years</strong> back, or as far back as your phone holds data. From Health Connect it is about the last
+30 days. If you connected before we began reading all past data, we read it only after you agree to
+that in the app.</li>
+<li><strong>What we store:</strong> daily values, body measurements and workout summaries. Your heart rate through the
+day is read <strong>on your phone only</strong>, to estimate body stress and <strong>active minutes</strong> (time spent with
+your heart rate raised). We store the daily results, not the continuous heart-rate trace.</li>
+<li><strong>What we work out from it:</strong> recovery, sleep, training load, body stress and an estimated
+<strong>biological age</strong>. The biological age uses your age together with resting heart rate, heart-rate
+variability, steps, active minutes and, if there is one, VO2 max, and is worked out on your phone.
+These are estimates for general wellness, not a medical assessment or diagnosis.</li>
+<li><strong>What we never do:</strong> use this data for advertising, sell it, or share it with data brokers. Kudu on
+your phone only reads from Apple Health and Health Connect. If you use Kudu on an Apple Watch, the
+watch app saves the workouts you do with it to Apple Health, with your permission.</li>
+<li><strong>Stopping:</strong> <strong>Disconnect and delete data</strong> on the Wearables screen withdraws your consent, stops the
+reading and deletes what was stored from Apple Health or Health Connect. Measurements you typed in
+yourself stay in your account.</li>
+</ul>
+<p><strong>d3) Nutrition data — special personal information (health)</strong> — if you use the nutrition features: the
+foods, meals, amounts, calories and nutrients you log, and when; foods you create or mark as favourites;
+barcodes you scan; and your calorie and nutrient targets with what they are based on (sex, age, height,
+weight, activity level and weight goal). <strong>Photos of meals and food labels</strong> are sent to our AI provider
+to be read and are <strong>not stored by us</strong>; we keep only the result, which you can check and change before it
+is logged (Section 6.6).</p>
 <p><strong>e) Photos</strong> — profile pictures and any workout/celebration photos you choose to add, plus the
 camera/photo-library permission you grant. Photos may reveal health-related information and are treated
 with care.</p>
@@ -136,6 +164,10 @@ us.</strong> We may receive limited transaction-confirmation data from the store
 infrastructure provider (RevenueCat — Section 7) receives your account identifier together with the
 store&#39;s purchase, renewal, and expiry data so that your entitlement can be recognised on any device you
 sign in on.</p>
+<p><strong>g2) Testing programme data</strong> — if you join our testing team: your email address, and the total cost of
+your AI Coach use, so that we can keep it within a limit. If you install Kudu through Apple&#39;s TestFlight,
+Apple may also pass on to us your name and email address, information about your device and how you use
+the test version, crash reports, and any feedback or screenshots you choose to send.</p>
 <p><strong>h) Technical and device data</strong> — basic technical data needed to operate and secure the app (app
 version, device/OS type, language, diagnostic/crash information, and network metadata such as IP address
 at the time of a request, used transiently for security and delivery).</p>
@@ -145,6 +177,8 @@ into the AI Coach, sensitive information you do not want processed as described 
 <ul>
 <li><strong>Directly from you</strong> — when you register, complete onboarding, log workouts, add notes or photos,
 set goals, or chat with the AI Coach.</li>
+<li><strong>From your phone&#39;s health store</strong> — Apple Health or Health Connect, only if you connect it and only
+the types you allow. Much of that data was recorded by your watch or by other apps.</li>
 <li><strong>Automatically</strong> — a limited amount of technical/diagnostic data generated when you use the app.</li>
 <li>We do <strong>not</strong> buy personal information about you from third-party data brokers.</li>
 </ul>
@@ -174,7 +208,7 @@ sections 26–27 — for us, <strong>your consent</strong>.</p>
 </tr>
 <tr>
 <td>2</td>
-<td>Core features — plans, logging, progress, calendar, 1RM tests, progression</td>
+<td>Core features — plans, logging, progress, calendar, 1RM tests, progression, food diary and targets</td>
 <td>3b–3e</td>
 <td>Contract</td>
 <td>Contract</td>
@@ -182,8 +216,8 @@ sections 26–27 — for us, <strong>your consent</strong>.</p>
 </tr>
 <tr>
 <td>3</td>
-<td>Provide the optional AI Coach and remember your conversations</td>
-<td>3f, 3b–3d</td>
+<td>Provide the optional AI Coach, remember your conversations, and read meal and food-label photos</td>
+<td>3f, 3b–3d3</td>
 <td>Contract</td>
 <td>Contract</td>
 <td><strong>Consent</strong> (health)</td>
@@ -194,6 +228,14 @@ sections 26–27 — for us, <strong>your consent</strong>.</p>
 <td>3b–3d</td>
 <td>Contract / legitimate interest</td>
 <td>Contract / legitimate interests</td>
+<td><strong>Consent</strong> (health)</td>
+</tr>
+<tr>
+<td>4a</td>
+<td>Show recovery, sleep, training load, body stress, body measurements and estimated biological age from a connected health store, including past data</td>
+<td>3b, 3d, 3d2</td>
+<td>Consent</td>
+<td>Consent</td>
 <td><strong>Consent</strong> (health)</td>
 </tr>
 <tr>
@@ -214,8 +256,8 @@ sections 26–27 — for us, <strong>your consent</strong>.</p>
 </tr>
 <tr>
 <td>7</td>
-<td>Fix bugs, understand faults, improve the Service</td>
-<td>3h, aggregated usage</td>
+<td>Fix bugs, understand faults, test and improve the Service</td>
+<td>3g2, 3h, aggregated usage</td>
 <td>Legitimate interest</td>
 <td>Legitimate interests</td>
 <td>—</td>
@@ -237,7 +279,7 @@ sections 26–27 — for us, <strong>your consent</strong>.</p>
 <td>Legal claims where applicable</td>
 </tr>
 </tbody></table>
-<p>5.1. <strong>Consent for health data.</strong> Because items 2–4 involve special personal information (health), we
+<p>5.1. <strong>Consent for health data.</strong> Because items 2–4a involve special personal information (health), we
 rely on your <strong>consent</strong>, given when you choose to provide that data and use those features. <strong>You can
 withdraw consent at any time</strong> (Section 11) — though doing so may mean we can no longer provide the
 features that depend on it.</p>
@@ -259,7 +301,9 @@ essential service messages. See also Terms of Service §4.4.</p>
 <p>6.1. <strong>What is sent.</strong> When you use the AI Coach, we send your message and relevant context (parts of
 your profile and training history needed to answer) to our AI provider, <strong>Anthropic</strong>, which runs the
 model that generates the reply. Anthropic processes this as our <strong>operator (POPIA) / processor
-(GDPR)</strong> to return a response to us, which we then show and store as your conversation.</p>
+(GDPR)</strong> to return a response to us, which we then show and store as your conversation. If you connected
+a health store and ask something it helps with, the context can include your sleep, resting heart rate,
+heart-rate variability, breathing rate, VO2 max, steps, active energy and workout summaries.</p>
 <p>6.2. <strong>Training.</strong> We use Anthropic&#39;s commercial API. Under Anthropic&#39;s commercial terms, inputs and outputs submitted through its API are not used to train Anthropic&#39;s models.</p>
 <p>6.3. <strong>International transfer.</strong> This processing may involve transferring your data outside South Africa
 (and outside the EU/EEA), e.g. to the United States. We apply the safeguards in Section 8.</p>
@@ -268,6 +312,10 @@ use it. You can delete AI conversations in the app; deletion is subject to Secti
 <p>6.5. <strong>Do not over-share.</strong> Please avoid sending the AI Coach information you would not want processed as
 described here (for example, third parties&#39; personal information, or medical detail beyond what you are
 comfortable sharing).</p>
+<p>6.6. <strong>Meal and food-label photos.</strong> When you use a photo to log food, the photo and any note you add are
+sent to Anthropic to estimate the foods and nutrients or to read the label. We do not store the photo.
+Please keep faces and other people out of the shot. Photos are optional: you can search, scan a barcode or
+type food in instead.</p>
 <h2>7. Who we share your information with</h2>
 <p>We share personal information only as needed to run the Service, with providers bound to protect it
 (&quot;operators&quot; under POPIA / &quot;processors&quot; under GDPR):</p>
@@ -282,12 +330,12 @@ comfortable sharing).</p>
 <tbody><tr>
 <td><strong>Supabase</strong> (backend/database/auth host)</td>
 <td>Operator/processor</td>
-<td>Stores your account, profile, workout, health, photo, and AI-conversation data; handles authentication.</td>
+<td>Stores your account, profile, workout, health, nutrition, photo, and AI-conversation data; handles authentication.</td>
 </tr>
 <tr>
 <td><strong>Anthropic</strong> (AI provider)</td>
 <td>Sub-operator/sub-processor</td>
-<td>Receives AI Coach messages + context to generate responses (Section 6), including wearable summaries if you connected one.</td>
+<td>Receives AI Coach messages + context to generate responses (Section 6), including wearable summaries if you connected one, and the meal and food-label photos you choose to send.</td>
 </tr>
 <tr>
 <td><strong>Apple App Store / Google Play</strong></td>
@@ -297,7 +345,7 @@ comfortable sharing).</p>
 <tr>
 <td><strong>RevenueCat</strong> (subscription infrastructure)</td>
 <td>Operator/processor</td>
-<td>Manages subscription state and entitlements. Receives your account identifier and the store&#39;s purchase/renewal/expiry data, and reports entitlement changes back to us. Does <strong>not</strong> receive your training, health, photo, or AI Coach data.</td>
+<td>Manages subscription state and entitlements. Receives your account identifier and the store&#39;s purchase/renewal/expiry data, and reports entitlement changes back to us. Does <strong>not</strong> receive your training, health, nutrition, photo, or AI Coach data.</td>
 </tr>
 <tr>
 <td><strong>Expo / EAS</strong> <em>(build &amp; update infrastructure)</em></td>
@@ -305,20 +353,35 @@ comfortable sharing).</p>
 <td>App delivery, over-the-air updates, diagnostics.</td>
 </tr>
 <tr>
+<td><strong>Apple TestFlight</strong> <em>(testers only)</em></td>
+<td>Independent controller</td>
+<td>Delivers test versions and passes crash reports and feedback to us (Section 3 g2).</td>
+</tr>
+<tr>
+<td><strong>Open Food Facts</strong> (public food database)</td>
+<td>Independent controller</td>
+<td>When you scan a barcode we do not already have, your phone sends it that barcode, and it can see your IP address as any website can. It is not told who you are or what you ate.</td>
+</tr>
+<tr>
 <td><strong>YouTube / Google</strong></td>
 <td>Independent controller</td>
 <td>Serves embedded exercise videos; governed by their own terms and privacy policy.</td>
 </tr>
 <tr>
+<td><strong>Pexels / Unsplash</strong> (stock photos)</td>
+<td>Independent controllers</td>
+<td>Serve some pictures shown in the app, and can see your IP address when one loads.</td>
+</tr>
+<tr>
 <td><strong>Analytics / crash reporting</strong></td>
 <td>—</td>
-<td><strong>None.</strong> No analytics or crash-reporting service is enabled in this version of the app. We will update this table before adding one.</td>
+<td><strong>None.</strong> No analytics or crash-reporting service is enabled in this version of the app. Apple&#39;s TestFlight gives us crash reports from testers, as described above. We will update this table before adding a service of our own.</td>
 </tr>
 </tbody></table>
 <p>We may also disclose personal information: to professional advisers; to a buyer or successor if we sell
 or restructure the business (subject to this Policy); and where required to comply with the law, enforce
 our Terms, or protect the rights, safety, or property of users or the public.</p>
-<p>The table above is the complete list of operators and sub-processors at the effective date of this Policy. Each processes personal information under its own data-processing terms with us. We will update this table before adding or replacing a provider.</p>
+<p>The table above is the complete list of operators and sub-processors at the effective date of this Policy. Each operator processes personal information under its own data-processing terms with us; the independent controllers work under their own terms and privacy policies. We will update this table before adding or replacing a provider.</p>
 <h2>8. International data transfers</h2>
 <p>Some providers are located outside South Africa and the EU/EEA (including the United States). Where
 personal information is transferred across borders we rely on appropriate safeguards:</p>
@@ -338,7 +401,7 @@ account, we delete or de-identify the associated personal information within a r
 that (a) residual copies may persist in secure backups for a limited rolling period before being
 overwritten, and (b) we may retain limited data where required for legal, tax, security, or
 dispute-resolution reasons, or in anonymised/aggregated form that no longer identifies you.</p>
-<p>9.3. <strong>Specific periods.</strong> (a) <strong>Account, profile, training and health data</strong> are kept while your account is active and deleted when you delete your account (deletion in the app removes your profile and all data linked to it immediately), with residual copies in backups overwritten within 30 days. (b) <strong>AI Coach conversations and saved coach memories</strong> are kept until you delete them or your account. (c) <strong>Subscription and purchase records</strong> (the store transaction identifiers and entitlement history we receive from the app stores and RevenueCat) are kept for 5 years after the transaction, as South African tax legislation requires. (d) <strong>Consent and legal records</strong> (your acceptance of these documents and the health-data consent) are kept for as long as needed to demonstrate compliance, and for 5 years after your account is deleted. (e) We do not currently delete accounts for inactivity; if we introduce such a rule we will update this Policy and notify you first.</p>
+<p>9.3. <strong>Specific periods.</strong> (a) <strong>Account, profile, training, nutrition and health data</strong> are kept while your account is active and deleted when you delete your account (deletion in the app removes your profile and all data linked to it immediately), with residual copies in backups overwritten within 30 days. Data read from Apple Health or Health Connect, including past data, is also deleted from your account when you choose <strong>Disconnect and delete data</strong>. (b) <strong>AI Coach conversations and saved coach memories</strong> are kept until you delete them or your account. (c) <strong>Subscription and purchase records</strong> (the store transaction identifiers and entitlement history we receive from the app stores and RevenueCat) are kept for 5 years after the transaction, as South African tax legislation requires. (d) <strong>Consent and legal records</strong> (your acceptance of these documents and the health-data consent) are kept for as long as needed to demonstrate compliance, and for 5 years after your account is deleted. (e) We do not currently delete accounts for inactivity; if we introduce such a rule we will update this Policy and notify you first.</p>
 <h2>10. How we keep your information secure</h2>
 <p>We take appropriate, reasonable technical and organisational measures (POPIA section 19) to protect your
 information, including encryption in transit, access controls and row-level security so users can only
@@ -412,7 +475,7 @@ the California Consumer Privacy Act as amended by the CPRA (&quot;CCPA/CPRA&quot
 as Virginia, Colorado, Connecticut, and others.</em></p>
 <p>C.1. <strong>Categories of personal information we collect.</strong> Identifiers (e.g. email, username); customer
 records; internet/device activity and diagnostics; photos; and <strong>&quot;sensitive personal information&quot;</strong> —
-namely <strong>health/fitness data</strong> (body metrics, workout and pain/injury data) and account log-in
+namely <strong>health/fitness data</strong> (body metrics, readings from a connected health store, nutrition, workout and pain/injury data) and account log-in
 credentials. See Part A Section 3 for detail, and Section 5 for the purposes.</p>
 <p>C.2. <strong>Sale / sharing / targeted advertising.</strong> <strong>We do not &quot;sell&quot; your personal information and do not
 &quot;share&quot; it for cross-context behavioural (targeted) advertising</strong> as those terms are defined under
